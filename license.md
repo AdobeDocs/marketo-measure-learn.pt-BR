@@ -3,7 +3,6 @@ source-git-commit: 0a1849609b6042499a47917cd18fa9fb82c3fd83
 workflow-type: tm+mt
 source-wordcount: '171'
 ht-degree: 100%
-
 ---
 # Licença do MIT
 
